@@ -1,0 +1,9 @@
+ring_n,slots,matrix_dim,strategy,ciphertext_count,rotations,pt_ct_mults,keygen_ms,encrypt_ms,eval_ms,plaintext_ms,max_abs_error,mean_abs_error,ct_expansion_ratio,input_ct_bytes
+16,8,4,naive_elementwise,4,0,16,0.548,0.355,1.01,0.00192,6.329e-07,3.043e-07,68.5,2192
+16,8,4,diagonal_simd,1,3,4,0.548,0.067,0.563,0.00192,1.508e-06,5.625e-07,17.12,548
+32,16,4,naive_elementwise,4,0,16,0.752,0.66,2.951,0.00106,5.505e-06,3.072e-06,137.0,4384
+32,16,4,diagonal_simd,1,3,4,0.752,0.162,1.621,0.00106,1.817e-06,1.223e-06,34.25,1096
+32,16,8,naive_elementwise,8,0,64,1.154,1.194,11.468,0.00093,9.138e-06,3.268e-06,137.0,8768
+32,16,8,diagonal_simd,1,7,8,1.154,0.16,3.494,0.00093,9.124e-06,2.517e-06,17.12,1096
+64,32,8,naive_elementwise,8,0,64,3.252,4.646,41.272,0.00091,4.009e-06,1.981e-06,274.0,17536
+64,32,8,diagonal_simd,1,7,8,3.252,0.496,12.564,0.00091,9.162e-06,4.416e-06,34.25,2192

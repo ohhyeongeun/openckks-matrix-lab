@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openckks-matrix-lab"
+version = "0.1.0"
+description = "Educational open-source CKKS & diagonal SIMD encrypted matrix multiplication lab inspired by ZDNet Korea's 4th/4.5th-gen homomorphic encryption coverage."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Hyeon-Geun Oh", email = "ohhyeongeun@users.noreply.github.com"}
+]
+dependencies = [
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
